@@ -43,5 +43,8 @@
     ./playerctl.nix
     ./solar.nix
     ./mouse-battery.nix
+    ./stellarium.nix
+    ./arduino.nix
+    ./bambu.nix
   ];
 }

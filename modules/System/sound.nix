@@ -18,6 +18,7 @@
           actions.update-props = {
             "audio.rate" = 384000;
             "audio.allowed-rates" = [ 384000 ];
+	    "node.force-rate" = 384000;
             "api.alsa.period-size" = 4096;   # bigger buffer for 384 kHz, against crackling
           };
         }

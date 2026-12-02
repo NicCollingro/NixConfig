@@ -17,6 +17,7 @@
     ./nix-ld.nix
     ./c-toolchain.nix
     ./logitech.nix
+    ./appimage.nix
   ];
 
   boot.kernelParams = [ "usbcore.autosuspend=-1" ];

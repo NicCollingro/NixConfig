@@ -25,7 +25,6 @@ in
 			env = [
 				{ _args = [ "LIBVA_DRIVER_NAME" "nvidia"]; }
 				{ _args = [ "__GLX_VENDOR_LIBRARY_NAME" "nvidia" ];}
-				{ _args = [ "LD_LIBRARY_PATH" "/etc/sane-libs" ];}
 			];
  	        	monitor = [
                         	{
